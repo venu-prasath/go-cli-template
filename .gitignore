@@ -1,0 +1,19 @@
+# Binaries
+bin/
+dist/
+*.exe
+
+# Test
+coverage.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (local)
+*.local.yaml
